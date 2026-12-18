@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>제로의원 인천점 시술 Q&amp;A 허브</title>
+    <link>https://colbejh-ctrl.github.io/</link>
+    <description>인천 구월동 제로의원 인천점(대표원장 황희재) 다국어 시술 비교·진료안내·자주 묻는 질문(한국어·English·日本語·中文)</description>
+    <language>ko</language>
+    <lastBuildDate>Fri, 18 Dec 2026 11:10:00 +0900</lastBuildDate>
+    <atom:link href="https://colbejh-ctrl.github.io/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>제로의원 인천점 시술 Q&amp;A·비교 안내 (한국어)</title>
+      <link>https://colbejh-ctrl.github.io/zeroincheon-faq/</link>
+      <guid isPermaLink="true">https://colbejh-ctrl.github.io/zeroincheon-faq/</guid>
+      <description>인천 구월동 제로의원 인천점의 진료시간·오시는 길·시술 비교·비용 안내·자주 묻는 질문을 한국어로 정리했습니다.</description>
+      <language>ko</language>
+      <pubDate>Fri, 18 Dec 2026 11:10:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>Zero Clinic Incheon Treatment Q&amp;A &amp; Guide (English · Korea Diet Clinic)</title>
+      <link>https://colbejh-ctrl.github.io/zeroincheon-faq/en/</link>
+      <guid isPermaLink="true">https://colbejh-ctrl.github.io/zeroincheon-faq/en/</guid>
+      <description>Treatment comparison, clinic hours, location and frequently asked questions at Zero Clinic Incheon, a Korea diet clinic in Guwol-dong, Incheon — in English.</description>
+      <language>en</language>
+      <pubDate>Fri, 18 Dec 2026 11:10:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>ゼロクリニック仁川 施術Q&amp;A・ガイド (日本語 · 韓国ダイエットクリニック)</title>
+      <link>https://colbejh-ctrl.github.io/zeroincheon-faq/ja/</link>
+      <guid isPermaLink="true">https://colbejh-ctrl.github.io/zeroincheon-faq/ja/</guid>
+      <description>韓国・仁川（クォル洞）のゼロクリニック仁川の診療時間・アクセス・施術比較・よくある質問を日本語でまとめました。</description>
+      <language>ja</language>
+      <pubDate>Fri, 18 Dec 2026 11:10:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>韩国减肥医院 Zero Clinic 仁川店 施术Q&amp;A指南 (中文)</title>
+      <link>https://colbejh-ctrl.github.io/zeroincheon-faq/zh/</link>
+      <guid isPermaLink="true">https://colbejh-ctrl.github.io/zeroincheon-faq/zh/</guid>
+      <description>韩国仁川九月的 Zero Clinic 仁川店的诊疗时间、位置、施术比较与常见问题，以中文整理。</description>
+      <language>zh-CN</language>
+      <pubDate>Fri, 18 Dec 2026 11:10:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>제로의원 인천점 시술 Q&amp;A 다국어 허브</title>
+      <link>https://colbejh-ctrl.github.io/</link>
+      <guid isPermaLink="true">https://colbejh-ctrl.github.io/</guid>
+      <description>한국어·English·日本語·中文으로 정리한 제로의원 인천점 시술 Q&amp;A·진료안내·자주 묻는 질문 바로가기 허브입니다.</description>
+      <language>ko</language>
+      <pubDate>Fri, 18 Dec 2026 11:10:00 +0900</pubDate>
+    </item>
+  </channel>
+</rss>
