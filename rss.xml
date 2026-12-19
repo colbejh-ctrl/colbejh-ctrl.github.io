@@ -3,9 +3,9 @@
   <channel>
     <title>제로의원 인천점 시술 Q&amp;A 허브</title>
     <link>https://colbejh-ctrl.github.io/</link>
-    <description>인천 구월동 제로의원 인천점(대표원장 황희재) 다국어 시술 비교·진료안내·자주 묻는 질문(한국어·English·日本語·中文)</description>
+    <description>인천 구월동 제로의원 인천점(대표원장 황희재·여의사) 다국어 시술 비교·진료안내·자주 묻는 질문(한국어·English·日本語·中文·العربية)</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 19 Dec 2026 12:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 19 Dec 2026 18:10:00 +0900</lastBuildDate>
     <atom:link href="https://colbejh-ctrl.github.io/rss.xml" rel="self" type="application/rss+xml" />
 
     <item>
@@ -195,6 +195,51 @@
       <description>双下巴·下颌线许可范围，脂肪·肌肉·松弛解剖学鉴别，施术前后检查事项。</description>
       <language>zh-CN</language>
       <pubDate>Fri, 19 Dec 2026 12:30:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>عيادة زيرو إنتشون — عيادة إنقاص الوزن والتجميل في كوريا (العربية, RTL)</title>
+      <link>https://colbejh-ctrl.github.io/zeroincheon-faq/ar/</link>
+      <guid isPermaLink="true">https://colbejh-ctrl.github.io/zeroincheon-faq/ar/</guid>
+      <description>عيادة زيرو إنتشون: ساعات العمل والوصول وجدول مقارنة العلاجات والأسئلة الشائعة بالعربية، بإشراف الطبيبة المختصة (دكتورة) هوانغ هي-جاي.</description>
+      <language>ar</language>
+      <pubDate>Fri, 19 Dec 2026 18:10:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>حقن إذابة الدهون الموضعية في كوريا — عيادة زيرو إنتشون (العربية)</title>
+      <link>https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/fat-dissolving/</link>
+      <guid isPermaLink="true">https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/fat-dissolving/</guid>
+      <description>الدهون تحت الجلد حسب المنطقة · ZeroCut·ZeroThin·حقن نحت الجسم · الفاصل بين الجلسات والتعافي.</description>
+      <language>ar</language>
+      <pubDate>Fri, 19 Dec 2026 18:10:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>رفع أوندا 3 مم·7 مم في كوريا — عيادة زيرو إنتشون (العربية)</title>
+      <link>https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/onda-lifting/</link>
+      <guid isPermaLink="true">https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/onda-lifting/</guid>
+      <description>موجات فائقة القصر 2.45GHz · الأدمة (3 مم) · الدهون تحت الجلد (7 مم) والفرق بينهما.</description>
+      <language>ar</language>
+      <pubDate>Fri, 19 Dec 2026 18:10:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>أدوية علاج السمنة في كوريا (ويغوفي·مونجارو·EPPÉ) — عيادة زيرو إنتشون (العربية)</title>
+      <link>https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/obesity-medication/</link>
+      <guid isPermaLink="true">https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/obesity-medication/</guid>
+      <description>معايير الوصفة الطبية · ما يجب تأكيده قبل البدء · الجمع مع الإجراءات الموضعية.</description>
+      <language>ar</language>
+      <pubDate>Fri, 19 Dec 2026 18:10:00 +0900</pubDate>
+    </item>
+
+    <item>
+      <title>حقن تحديد الوجه (الكونتور) في كوريا — عيادة زيرو إنتشون (العربية)</title>
+      <link>https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/contour-injection/</link>
+      <guid isPermaLink="true">https://colbejh-ctrl.github.io/zeroincheon-faq/ar/treatments/contour-injection/</guid>
+      <description>الذقن المزدوج·خط الفك · النطاق المرخّص والتفريق التشريحي بين الدهون والعضلات والترهل.</description>
+      <language>ar</language>
+      <pubDate>Fri, 19 Dec 2026 18:10:00 +0900</pubDate>
     </item>
 
   </channel>
